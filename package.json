@@ -1,0 +1,14 @@
+{
+  "name": "a1-crackers",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "install:all": "npm --prefix api install && npm --prefix web install",
+    "dev": "concurrently -n api,web -c yellow,cyan \"npm --prefix api run dev\" \"npm --prefix web run dev\"",
+    "build": "npm --prefix web install && npm --prefix web run build",
+    "start": "npm --prefix api run start",
+    "test": "npm --prefix api test",
+    "admin:reset": "npm --prefix api run admin:reset"
+  },
+  "devDependencies": { "concurrently": "^9.1.0" }
+}

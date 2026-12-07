@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+!.env.example
+dist/
+*.log
+*.tar.gz
+
+# web/ is its own git repo (has its own pre-revamp tag + revamp branch)
+/web/
